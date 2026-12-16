@@ -15,3 +15,6 @@ a autorização final. Use Issues para relatar problemas sem anexar ROMs, BIOS,
 credenciais, arquivos pessoais ou logs que os contenham.
 
 [English](README.en.md)
+
+### Ao Vivo
+O player exibido na WebView é do [FightSet](https://fightset.com/). As partidas e o serviço online são do [Fightcade](https://www.fightcade.com/). Créditos às respectivas equipes. O Fighter Replay Mobile é um projeto independente, sem vínculo oficial. A disponibilidade depende desses serviços. O canal comunitário permanece fechado; a consulta sobre autorização para integração foi enviada e a resposta está pendente.
