@@ -1,10 +1,10 @@
-# Histórico de versões
+# Histórico de versões · Changelog
 
-## 0.4.68 — R5 de teste, ainda não publicada
-- Consulta de Releases estáveis do canal comunitário, tela de atualizações, download cancelável e verificação de SHA-256, pacote, versão e assinatura.
-- Versão pessoal permanece fora do canal.
-- Recursos, mídia e layout da R4 preservados.
+## 0.4.68 — Edição comunitária / Community edition
 
-## 0.4.67 — R4 de teste
-- Banner arcade, Estação Neon, Pátio do Sol, logo Waldergreys sem Ralf, créditos do Brenno.
-- Dojo ao Luar no Ao Vivo em tela cheia e trilha Boss Fight 2 no menu.
+- **Ao Vivo / Live:** partidas públicas de KOF 2002 via FightSet, modo tela cheia e créditos dos serviços. / Public KOF 2002 matches via FightSet, fullscreen mode and service credits.
+- **Replays e MP4 / Replays and MP4:** reprodução local dos replays compatíveis, favoritos e histórico, navegação e exportação de trechos. / Local playback of compatible replays, favorites and history, seeking and clip export.
+- **Visual / Artwork:** oito fundos renovados na edição comunitária, Dojo ao Luar como padrão e emblema comunitário aprovado. / Eight refreshed community backgrounds, Moonlit Dojo as the default and the approved community badge.
+- **Atualizações / Updates:** consulta de Releases estáveis, validação do APK e instalação com confirmação do Android. / Stable Release checks, APK verification, and installation through the Android confirmation prompt.
+- **Migração / Migration:** dados compatíveis exportados e importados localmente. / Local export and import of supported data.
+- Gratuita, sem anúncios, ROMs ou BIOS incluídas. / Free, no ads, with no ROMs or BIOS files included.
